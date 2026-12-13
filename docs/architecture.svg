@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 652" width="1240" height="652" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#5c636a"/></marker><marker id="back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#5c636a"/></marker></defs>
+<rect width="1240" height="652" fill="#ffffff"/>
+<text x="44" y="40" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e1e1e" text-anchor="start">BeeHaven — medallion data pipeline on Azure</text>
+<text x="44" y="62" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5c5f66" text-anchor="start">Beehive sensor CSVs and DWD weather, cleaned and joined into one hourly table.</text>
+<text x="44" y="104" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7048e8" text-anchor="start">AZURE DATA FACTORY</text>
+<text x="44" y="120" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#9aa0a6">DFBeeHaven</text>
+<rect x="176" y="92" width="268" height="54" rx="13" fill="#ece6ff" stroke="#7048e8" stroke-width="2"/>
+<text x="310.0" y="114" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e1e1e" text-anchor="middle">BlobToBronzeNew</text>
+<text x="310.0" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="middle">copy raw CSVs into the lake</text>
+<line x1="264" y1="146" x2="264" y2="248" stroke="#7048e8" stroke-width="1.4" stroke-dasharray="3 5" opacity="0.55"/>
+<rect x="464" y="92" width="300" height="54" rx="13" fill="#ece6ff" stroke="#7048e8" stroke-width="2"/>
+<text x="614.0" y="114" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e1e1e" text-anchor="middle">BronzeNewToSilver</text>
+<text x="614.0" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="middle">archive · stage · notebook · clear</text>
+<line x1="578" y1="146" x2="578" y2="248" stroke="#7048e8" stroke-width="1.4" stroke-dasharray="3 5" opacity="0.55"/>
+<rect x="776" y="92" width="300" height="54" rx="13" fill="#ece6ff" stroke="#7048e8" stroke-width="2"/>
+<text x="926.0" y="114" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e1e1e" text-anchor="middle">SilverToGold</text>
+<text x="926.0" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="middle">stage · notebook · clear</text>
+<line x1="890" y1="146" x2="890" y2="248" stroke="#7048e8" stroke-width="1.4" stroke-dasharray="3 5" opacity="0.55"/>
+<rect x="44" y="186" width="180" height="148" rx="13" fill="#f4f5f7" stroke="#adb5bd" stroke-width="2"/>
+<rect x="60" y="201" width="55" height="19" rx="9.5" fill="#6c757d"/>
+<text x="88" y="214.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.9">SOURCE</text>
+<text x="60" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e1e1e" text-anchor="start">Blob Storage</text>
+<text x="60" y="260" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">beecontainer</text>
+<text x="60" y="282" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5c5f66" text-anchor="start">flow · temperature</text>
+<text x="60" y="300" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5c5f66" text-anchor="start">humidity · weight</text>
+<text x="60" y="318" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#5c5f66" text-anchor="start">(raw CSV)</text>
+<rect x="304" y="186" width="236" height="148" rx="13" fill="#ffe8cc" stroke="#e8590c" stroke-width="2"/>
+<rect x="320" y="201" width="55" height="19" rx="9.5" fill="#e8590c"/>
+<text x="348" y="214.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.9">BRONZE</text>
+<text x="320" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e1e1e" text-anchor="start">bronze/</text>
+<text x="320" y="264" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">new/</text>
+<text x="330" y="281" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5c5f66" text-anchor="start" font-style="italic">landing zone</text>
+<text x="320" y="296" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">archive/{sensor}/</text>
+<text x="330" y="313" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5c5f66" text-anchor="start" font-style="italic">timestamped, immutable</text>
+<rect x="616" y="186" width="236" height="148" rx="13" fill="#eceef0" stroke="#7c848c" stroke-width="2"/>
+<rect x="632" y="201" width="55" height="19" rx="9.5" fill="#5c636a"/>
+<text x="660" y="214.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.9">SILVER</text>
+<text x="632" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e1e1e" text-anchor="start">silver/</text>
+<text x="632" y="264" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">processing/</text>
+<text x="642" y="281" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5c5f66" text-anchor="start" font-style="italic">staging</text>
+<text x="632" y="296" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">{city}/{domain}/</text>
+<text x="642" y="313" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5c5f66" text-anchor="start" font-style="italic">cleaned Parquet</text>
+<rect x="928" y="186" width="268" height="148" rx="13" fill="#fff3bf" stroke="#e5a000" stroke-width="2"/>
+<rect x="944" y="201" width="41" height="19" rx="9.5" fill="#b67c00"/>
+<text x="964" y="214.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.9">GOLD</text>
+<text x="944" y="242" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e1e1e" text-anchor="start">gold/</text>
+<text x="944" y="264" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">processing/</text>
+<text x="954" y="281" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#5c5f66" text-anchor="start" font-style="italic">staging</text>
+<text x="944" y="296" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">hivedata__{run}.parquet</text>
+<text x="944" y="313" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e1e1e" text-anchor="start">summary/</text>
+<line x1="242" y1="260.0" x2="286" y2="260.0" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)"/>
+<line x1="556" y1="260.0" x2="600" y2="260.0" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)"/>
+<line x1="868" y1="260.0" x2="912" y2="260.0" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)"/>
+<path d="M 304 350 v 8 H 1196 v -8" fill="none" stroke="#9aa0a6" stroke-width="1.4"/>
+<text x="422" y="376" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5c5f66" text-anchor="middle">ADLS Gen2  ·  datalakecontainer</text>
+<text x="44" y="424" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1971c2" text-anchor="start">AZURE SYNAPSE</text>
+<text x="44" y="440" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#9aa0a6">Spark pool · beesparkpool</text>
+<rect x="616" y="412" width="236" height="112" rx="13" fill="#d8ebff" stroke="#1971c2" stroke-width="2"/>
+<text x="632" y="439" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e1e1e" text-anchor="start">04_Silver_processing</text>
+<circle cx="637" cy="458.5" r="2.3" fill="#1971c2"/>
+<text x="646" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">localise to UTC, split flow by sign</text>
+<circle cx="637" cy="475.5" r="2.3" fill="#1971c2"/>
+<text x="646" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">outliers (median/MAD), interpolate</text>
+<circle cx="637" cy="492.5" r="2.3" fill="#1971c2"/>
+<text x="646" y="496" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">fetch Bright Sky weather</text>
+<rect x="725" y="344" width="18" height="22" fill="#ffffff"/>
+<line x1="734" y1="404" x2="734" y2="342" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#back)"/>
+<rect x="928" y="412" width="268" height="112" rx="13" fill="#d8ebff" stroke="#1971c2" stroke-width="2"/>
+<text x="944" y="439" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e1e1e" text-anchor="start">05_Silver_to_Gold</text>
+<circle cx="949" cy="458.5" r="2.3" fill="#1971c2"/>
+<text x="958" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">resample flow to hourly totals</text>
+<circle cx="949" cy="475.5" r="2.3" fill="#1971c2"/>
+<text x="958" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">join weather on timestamp</text>
+<circle cx="949" cy="492.5" r="2.3" fill="#1971c2"/>
+<text x="958" y="496" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">write hivedata + 3 summaries</text>
+<rect x="1053" y="344" width="18" height="22" fill="#ffffff"/>
+<line x1="1062" y1="404" x2="1062" y2="342" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#back)"/>
+<rect x="300" y="412" width="220" height="62" rx="13" fill="#d8f5dd" stroke="#2f9e44" stroke-width="2"/>
+<text x="316" y="438" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e1e1e" text-anchor="start">Bright Sky API</text>
+<text x="316" y="457" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">hourly DWD observations</text>
+<line x1="526" y1="443" x2="606" y2="443" stroke="#5c636a" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)"/>
+<line x1="44" y1="562" x2="1196" y2="562" stroke="#e9ecef" stroke-width="1.5"/>
+<text x="44" y="586" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1e1e1e" text-anchor="start">Medallion</text>
+<text x="112" y="586" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5c5f66" text-anchor="start">chains BronzeNewToSilver → SilverToGold as one run. Every staging folder is cleared by a Delete activity on the</text>
+<text x="44" y="604" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5c5f66" text-anchor="start">success path only — a failed notebook leaves its input exactly where it was.</text>
+<rect x="760" y="610" width="13" height="13" rx="3.5" fill="#ece6ff" stroke="#7048e8" stroke-width="1.6"/>
+<text x="780" y="620" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">Data Factory</text>
+<rect x="880.0" y="610" width="13" height="13" rx="3.5" fill="#d8ebff" stroke="#1971c2" stroke-width="1.6"/>
+<text x="900.0" y="620" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">Synapse notebook</text>
+<rect x="1028.0" y="610" width="13" height="13" rx="3.5" fill="#d8f5dd" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="1048.0" y="620" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#5c5f66" text-anchor="start">External API</text>
+</svg>
